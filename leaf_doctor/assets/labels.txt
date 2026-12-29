@@ -1,0 +1,11 @@
+PLACEHOLDER — replace with the labels.txt from your Kaggle export bundle.
+The real file has one class name per line, in the exact order the model outputs them.
+Example (MangoLeafBD):
+Anthracnose
+Bacterial Canker
+Cutting Weevil
+Die Back
+Gall Midge
+Healthy
+Powdery Mildew
+Sooty Mould

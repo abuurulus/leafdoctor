@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: leafdoctor             # the APK of the release talks to https://leafdoctor.onrender.com
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: EXPERT_TOKEN        # password of the expert desk (/expert); Render makes one, see Environment
+        generateValue: true

@@ -1,0 +1,22 @@
+{
+ "model": "RiceVeinNet (kd-VeinNet-MobileNetV2-384, 5 networks)",
+ "model_version": "kd-VeinNet-MobileNetV2-384-ea30f845d243",
+ "input": {
+  "shape": [
+   1,
+   432,
+   432,
+   3
+  ],
+  "views": "whole 432x432, blade 512x256: lib/core/vein.dart",
+  "range": "0-255 raw RGB"
+ },
+ "temperature": 0.6700000000000004,
+ "reject_below_confidence": 0.7830172181129456,
+ "tflite_file": "model_fp16.tflite",
+ "precision": "float16",
+ "sha256_tflite": "ea30f845d243f416b436d2160e9b634c3e5f5ff3f40ad3ac332231c4ee3cd58f",
+ "smoke": false,
+ "metrics": {},
+ "likely_from_confidence": 0.5
+}

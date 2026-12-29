@@ -1,0 +1,49 @@
+name: leaf_doctor
+description: Leaf Doctor - names rice leaf diseases on the phone with RiceVeinNet and YOLOv8 (TFLite), without internet.
+publish_to: "none"
+version: 1.1.0+2
+
+environment:
+  sdk: ">=3.10.0 <4.0.0"
+  flutter: ">=3.38.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:     # Bangla for built-in widgets (buttons, pickers)
+    sdk: flutter
+  material_ui: ^1.1.0
+  flutter_litert: ^3.9.2
+  flutter_svg: ^2.2.1          # crop pictures (assets/crops/*.svg)
+  flutter_tts: ^4.2.5
+  http: ^1.6.0
+  image: ^4.10.1             # decode, EXIF orientation, resize
+  image_picker: ^1.2.3      # camera / gallery (Android photo picker, no storage permission)
+  path_provider: ^2.1.6
+  shared_preferences: ^2.5.5
+  url_launcher: ^6.3.2
+
+dev_dependencies:
+  integration_test:
+    sdk: flutter
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/model/        # model_fp16.tflite, labels.txt, app_config.json from notebook 28.6
+    - assets/rice/         # RiceVeinNet from thesis/code/export.py (same three files)
+    - assets/knowledge/    # diseases.json, shared with the server
+    - assets/crops/        # crop pictures: Noto Emoji (Apache 2.0) + tools/make_crop_icons.py
+  fonts:
+    - family: HindSiliguri  # SIL Open Font License, assets/fonts/OFL-HindSiliguri.txt
+      fonts:
+        - asset: assets/fonts/HindSiliguri-Regular.ttf
+        - asset: assets/fonts/HindSiliguri-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/HindSiliguri-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/HindSiliguri-Bold.ttf
+          weight: 700

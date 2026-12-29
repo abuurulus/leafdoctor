@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+*.apk
+server/data/
+server/.expert_token
+local.properties
+key.properties
+*.jks
+*.keystore
